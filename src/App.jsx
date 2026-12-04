@@ -8,7 +8,7 @@ import useProduct from "./hooks/useProduct.js";
 import HomePage from "./Pages/Home.jsx";
 import PhoneProducts from "./Pages/PhoneProducts.jsx";
 import ComputerProducts from "./Pages/ComputerProducts.jsx";
-import WatchProducts from "./Pages/WatchProducts.jsx";
+import WatchProducts from "./Pages/Watchproducts.jsx";
 import SingleProduct from "./Pages/SingleProduct.jsx";
 import AboutUs from "./Pages/AboutUs.jsx";
 import Contact from "./Pages/Contact.jsx";
